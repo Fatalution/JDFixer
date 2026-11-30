@@ -1,11 +1,11 @@
 ﻿{
   "$schema": "https://raw.githubusercontent.com/nike4613/ModSaber-MetadataFileSchema/master/Schema.json",
-  "author": "Zephyr",
+  "author": "Zephyr (Fatalution fork)",
   "description": "Automatically change jump distance and reaction time according to customized preferences",
   "gameVersion": "1.44.1",
   "id": "JDFixer",
   "name": "JDFixer",
-  "version": "7.4.1",
+  "version": "7.4.2",
   "dependsOn": {
     "BSIPA": "^4.3.5",
     "BeatSaberMarkupLanguage": "^1.12.2",
